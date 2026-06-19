@@ -1,0 +1,13 @@
+# 개인 건강 데이터·산출물 (절대 커밋 금지)
+**/assets/
+**/daily/
+weight_log.csv
+profile.md
+summary_data_*.json
+*.png
+
+# 파이썬
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
